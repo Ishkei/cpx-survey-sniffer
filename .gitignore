@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual env
+.venv/
+venv/
+ENV/
+
+# Editors/IDE
+.vscode/
+.idea/
+*.swp
+
+# Playwright/test artifacts
+playwright-report/
+playwright/.cache/
+.test-results/
+.test-output/
+pytest_cache/
+
+# Local data/output
+network_dump.jsonl
+cpx_cookies.json
+
+# OS
+.DS_Store
+Thumbs.db
